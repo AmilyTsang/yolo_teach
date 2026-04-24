@@ -1,0 +1,5 @@
+train: bisai/train
+val: bisai/val
+
+nc: 4
+names: ['1', '2','3','4']
